@@ -25,7 +25,7 @@ with result
 
 This example can be more complex:
 ```c#
-HtmlElement html = HtmlElement.New("html").AddChildren(
+string html = HtmlElement.New("html").AddChildren(
    HtmlElement.New("head").AddChildren(
       HtmlElement.New("title").SetInnerHTML("My website!"),
          HtmlElement.New("link").AddAttibutes(
